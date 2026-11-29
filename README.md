@@ -28,9 +28,10 @@ The public listing is named **BeatAPI Agent Toolkit**; its stable package ID
 remains `beatapi-agent-plugin`.
 
 The remote Skill is general-purpose: social/web research, SEO keyword and competitor
-analysis, text and decision models, image/video generation and media workflows.
+analysis, competitor ad research (Meta, Google and TikTok ad libraries), text and decision models, image/video generation and media workflows.
 Research, SEO analysis and creative production can be used independently or combined.
 SEO traffic figures are estimates, and ranking positions are dated snapshots, not live tracking.
+Ad library data is public ad-library content: Meta spend and reach are ranges, Google lists carry no ad copy, and media links expire.
 Social data is read/research
 only, not social posting. Public execution tools are generated individually from
 gateway capability contracts; local `capabilities_*` interfaces stay compatible.

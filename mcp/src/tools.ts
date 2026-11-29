@@ -244,7 +244,7 @@ export const toolDefinitions: readonly ToolDefinition[] = [
     name: "capabilities_search",
     title: "Search BeatAPI capabilities",
     description:
-      "Discover current models, social data, SEO data and Web capabilities. No authentication required. Copy returned references exactly.",
+      "Discover current models, social data, SEO data, ads data and Web capabilities. No authentication required. Copy returned references exactly.",
     inputSchema: z
       .object({
         query: z.string().optional(),

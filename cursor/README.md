@@ -1,6 +1,6 @@
 # BeatAPI for Cursor and Grok Bot
 
-Research social and web data, analyze SEO, and generate media through the hosted
+Research social and web data, analyze SEO, study competitor ads, and generate media through the hosted
 BeatAPI MCP service. No local Node runtime or copied API key is needed by users.
 
 ## Current status

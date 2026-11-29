@@ -38092,7 +38092,7 @@ var toolDefinitions = [
   {
     name: "capabilities_search",
     title: "Search BeatAPI capabilities",
-    description: "Discover current models, social data, SEO data and Web capabilities. No authentication required. Copy returned references exactly.",
+    description: "Discover current models, social data, SEO data, ads data and Web capabilities. No authentication required. Copy returned references exactly.",
     inputSchema: external_exports.object({
       query: external_exports.string().optional(),
       kind: external_exports.enum(["model", "data", "workflow"]).optional(),
