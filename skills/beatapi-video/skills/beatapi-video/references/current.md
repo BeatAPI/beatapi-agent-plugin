@@ -64,4 +64,4 @@ Each page is short and stands alone. Open one when its row applies.
 | Lyria / 谷歌音乐 / Flow Music: a song with a set length and tempo, then extend or rewrite a section (`model:lyria-3.5`, `action`) | <https://beatapi.io/skill-refs/recipes/music-lyria.md> |
 
 Direct APIs for developers (`/v1/responses`, `/v1/systemone`, OpenAPI):
-<https://docs.beatapi.io/>. Source: <https://github.com/BeatAPI/beatapi-skill>.
+<https://beatapi.io/docs>. Source: <https://github.com/BeatAPI/beatapi-skill>.

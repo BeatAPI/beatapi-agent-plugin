@@ -1,6 +1,6 @@
 # Realtime Video sessions
 
-Use the canonical guide at <https://docs.beatapi.io/realtime-video> together
+Use the canonical guide at <https://beatapi.io/docs/realtime-api> together
 with the bundled OpenAPI contract.
 
 ## Trust boundary

@@ -5,7 +5,7 @@ MCP tools `web_search`, `web_read`, `web_map`, `web_research`. Over REST:
 `/v1/web/research` with the same JSON bodies. They are also capabilities
 (`data:web.search`, `data:web.read`, `data:web.map`, `data:web.research`) that
 Search, Inspect and Run handle like any other. Fields:
-<https://docs.beatapi.io/web-search>. Unknown fields are rejected.
+<https://beatapi.io/docs/web-search>. Unknown fields are rejected.
 
 - Search and Research are billed per call, Read per page read, Map per URL
   returned. Pages that could not be read cost nothing.

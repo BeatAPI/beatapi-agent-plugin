@@ -9,7 +9,7 @@
 - Skill name: `beatapi-video`
 - Invocation: `$beatapi-video`
 - License: MIT
-- Product documentation: `https://docs.beatapi.io/`
+- Product documentation: `https://beatapi.io/docs`
 - API key creation: `https://beatapi.io/dashboard/apikeys`
 
 ## Before submission

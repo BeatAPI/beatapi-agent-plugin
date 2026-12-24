@@ -1,6 +1,6 @@
 # Recipe: edit or extend a video with Seedance 2.5
 
-Seedance 2.5 makes a new video from references, edits one of them, or extends one. Inspect `model:seedance-2.5` before a paid run: its input schema and price are live. Full reference: <https://docs.beatapi.io/video-api/seedance-2-5>.
+Seedance 2.5 makes a new video from references, edits one of them, or extends one. Inspect `model:seedance-2.5` before a paid run: its input schema and price are live. Full reference: <https://beatapi.io/docs/api-reference/video-api/seedance-2-5>.
 
 Poll any task with the status call from the Run page (<https://beatapi.io/skill-refs/run.md>):
 

@@ -1,6 +1,6 @@
 # Recipe: a song with Google Lyria 3.5 or Lyria 3 Pro
 
-For Lyria, Google's music model or Flow Music, or wants a set length and tempo, search `lyria`: `model:lyria-3.5` (recommended) or `model:lyria-3-pro`, same input and prices. Full reference: <https://docs.beatapi.io/audio-api/lyria>. Lyria is a beta served through a third-party route; a failed task is not billed.
+For Lyria, Google's music model or Flow Music, or wants a set length and tempo, search `lyria`: `model:lyria-3.5` (recommended) or `model:lyria-3-pro`, same input and prices. Full reference: <https://beatapi.io/docs/audio-api/lyria>. Lyria is a beta served through a third-party route; a failed task is not billed.
 
 Lyria has four actions and its own fields; Suno's (`custom_mode`, `style`, `persona_id`, `audio_url` and the rest) are refused. `generate`, `extend` and `replace_section` cost $0.07, `lyrics` $0.02. Each song action returns one track: an M4A in `data.output.url`, plus a WAV and cover art in `data.output.media`.
 

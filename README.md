@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://beatapi.io/"><strong>Explore BeatAPI</strong></a> ·
   <a href="https://beatapi.io/dashboard/apikeys">Create an API key</a> ·
-  <a href="https://docs.beatapi.io/">Docs</a> ·
+  <a href="https://beatapi.io/docs">Docs</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#api-key-and-secret-safety">Security</a> ·
   <a href="#verification">Verification</a>
